@@ -11,8 +11,7 @@ Installez-le sur votre machine.
 
 Ouvrez votre console d'exécution de ligne de commandes à l’intérieur du répertoire où est contenu le fichier app.js.
 Pour utiliser la librairie, vos commandes devront être de la forme :
-" node app.js <nomDeLaCommande> <nomDufichierATraiter1> <nomDufichierATraiter2(optionnel)>"
-
+**node app.js nomDeLaCommande nomDufichierATraiter1 nomDufichierATraiter2(optionnel)**
 Les fichier à traiter devront absolument être référencés en chemin absolu .
 Sur certaines commandes, vous n'aurez qu’un seul fichier à traiter (et donc qu’une seule référence de fichier à mettre).
 
