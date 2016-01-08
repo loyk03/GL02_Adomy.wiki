@@ -1,4 +1,5 @@
-## I- PRE-REQUIS NÉCESSAIRE
+## I- Pré-requis nécessaire
+![](https://nodejs.org/static/images/logos/nodejs.png)
 
 L’application Node JS avec la dernière mise à jour 4.2.4 installée
 Node.js est une plateforme logicielle libre et événementielle en JavaScript orientée
@@ -6,16 +7,16 @@ vers les applications réseau qui doivent pouvoir monter en charge.
 Téléchargez Node [ici](https://nodejs.org/en/download/) (Compatible avec Windows, Linux et Mac)
 Installez-le sur votre machine.
 
-## II- UTILISATION DE LA LIBRAIRIE
+## II- Utilisation de la librairie
 
 Ouvrez votre console d'exécution de ligne de commandes à l’intérieur du répertoire où est contenu le fichier app.js.
 Pour utiliser la librairie, vos commandes devront être de la forme :
-"** node app.js <nomDeLaCommande> <nomDufichierATraiter1> <nomDufichierATraiter2(optionnel)>**"
+" node app.js <nomDeLaCommande> <nomDufichierATraiter1> <nomDufichierATraiter2(optionnel)>"
 
 Les fichier à traiter devront absolument être référencés en chemin absolu .
 Sur certaines commandes, vous n'aurez qu’un seul fichier à traiter (et donc qu’une seule référence de fichier à mettre).
 
-## III- LISTE DES COMMANDES  A APPELER DANS LA CONSOLE
+## III- Liste des commandes à appeler dans la console
 
 ### a) convertCsvToIcal <cheminFichier>
  Cette commande effectue deux actions. Tout d’abord elle importe le fichier CSV, dont le chemin est spécifié,  dans le format pivot de la librairie. Puis elle l’exporte dans un format iCalendar.
