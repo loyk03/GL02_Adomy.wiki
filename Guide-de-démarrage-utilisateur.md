@@ -17,28 +17,30 @@ Sur certaines commandes, vous n'aurez qu’un seul fichier à traiter (et donc q
 
 ## III- Liste des commandes à appeler dans la console
 
-### a) convertCsvToIcal <cheminFichier>
+### a) convertCsvToIcal (un fichier à  référencer)
  Cette commande effectue deux actions. Tout d’abord elle importe le fichier CSV, dont le chemin est spécifié,  dans le format pivot de la librairie. Puis elle l’exporte dans un format iCalendar.
 
-### b) convertIcalToCsv<cheminFichier>
+### b) convertIcalToCsv (un fichier à  référencer)
 Cette commande effectue également deux actions. Tout d’abord elle importe le fichier iCalendar, dont le chemin est spécifié,  dans le format pivot de la librairie. Puis elle l’exporte dans un format CSV.
 
-### c) union <cheminFichier1> <cheminFichier2>
-Cette commande prend en argument deux fichiers de type iCalendar et permet  de créer un fichier de type même type  faisant l’union des deux calendriers de base.
+### c) union (deux fichiers à référencer)
+Cette commande prend en argument deux fichiers de type iCalendar et permet  de créer un fichier de  même type  faisant l’union des deux calendriers de base.
 
-### d) intersection<cheminFichier1> <cheminFichier2>
+### d) intersection (deux fichier à  référencer)
 Cette commande, prend en argument deux fichiers de type iCalendar et permet  de créer un fichier de même type faisant l’intersection des deux calendriers de base. En d’autres mots, elle récupère l’emploi du temps de deux employés et crée un emploie du temps avec  les horaires où les deux employés travaillent.
 
-### e) calculVolumeHoraire <cheminDuFichier>
+### e) calculVolumeHoraire (un fichier à  référencer)
 Elle prend en entrée un fichier de type iCalendar correspondant à l’emploi du temps d’un employé et affiche le nombre d’heures par semaines qu’effectue cet employé.
 
-### f) nombreInterventions <cheminDuFichier>
+### f) nombreInterventions (un fichier à  référencer)
 
 Elle prend en entrée un fichier de type iCalendar correspondant à l’emploi du temps d’un employé et affiche le nombre d’interventions effectuées au total par cet employé.
 
-### g) complementaire <cheminDuFichier>
+### g) complementaire (un fichier à  référencer)
 
 Elle prend en entrée un fichier de type iCalendar correspondant à l’emploi du temps d’un employé et permet de créer un autre fichier de même type correspondant à toutes les horaires où l’employé ne travaille pas.
+
+
 
 
 ## IV- Aide intégrée
