@@ -26,7 +26,7 @@ Cette commande effectue également deux actions. Tout d’abord elle importe le 
 ### c) union (deux fichiers à référencer)
 Cette commande prend en argument deux fichiers de type iCalendar et permet  de créer un fichier de  même type  faisant l’union des deux calendriers de base.
 
-### d) intersection (deux fichier à  référencer)
+### d) intersection (deux fichiers à  référencer)
 Cette commande, prend en argument deux fichiers de type iCalendar et permet  de créer un fichier de même type faisant l’intersection des deux calendriers de base. En d’autres mots, elle récupère l’emploi du temps de deux employés et crée un emploie du temps avec  les horaires où les deux employés travaillent.
 
 ### e) calculVolumeHoraire (un fichier à  référencer)
